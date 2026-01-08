@@ -1,0 +1,32 @@
+﻿@page
+@model WebApplication1.Pages.Task5Model
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Quote</title>
+</head>
+<body>
+
+    @if (Model.Selected != null)
+    {
+        <p>
+            <img src="@Model.Selected.AuthorImageUrl" alt="Author image" />
+        </p>
+
+        <p>
+            "@Model.Selected.Text"
+        </p>
+
+        <p>
+            — @Model.Selected.Author
+        </p>
+    }
+    else
+    {
+        <p>No quote available.</p>
+    }
+
+</body>
+</html>
